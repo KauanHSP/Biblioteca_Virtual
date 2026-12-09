@@ -32,10 +32,10 @@ function LivroCard({
 
   return (
     <div className="group h-full flex flex-col overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1 border rounded-lg bg-white dark:bg-slate-800">
-      <div className="h-32 bg-linear-to-r from-orange-600 to-orange-700 flex items-center justify-center overflow-hidden dark:bg-linear-to-r dark:from-purple-600 dark:to-purple-700">
-        <span className="text-white font-semibold text-2xl transition-transform duration-300 group-hover:scale-110 font-serif">
+      <div className="h-32 bg-linear-to-r from-orange-600 to-orange-700 flex items-center justify-center overflow-hidden px-4 text-center dark:bg-linear-to-r dark:from-purple-600 dark:to-purple-700">
+        <span className="text-white font-semibold text-lg sm:text-xl leading-snug wrap-break-word transition-transform duration-300 group-hover:scale-105 font-serif">
           {titulo}
-        </span>
+         </span>
       </div>
 
       <div className="p-5 flex-1 flex flex-col gap-3">

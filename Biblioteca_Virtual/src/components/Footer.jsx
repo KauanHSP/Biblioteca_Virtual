@@ -55,7 +55,7 @@ function Footer() {
         </div>
 
         <div className="mt-6 text-center text-sm text-gray-500 dark:text-gray-400">
-          © 2026 Biblioteca Virtual. Todos os direitos reservados.
+          © 2026 Biblioteca Papiros. Todos os direitos reservados.
         </div>
 
       </div>
