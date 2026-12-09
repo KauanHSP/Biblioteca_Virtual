@@ -3,7 +3,11 @@ export const generos = [
   "Ficção Científica",
   "Romance",
   "Mistério",
-  "História"
+  "História",
+  "Clássicos",
+  "Filosofia",
+  "Distopia",
+  "Drama"
 ];
 
 export const livros = [
@@ -86,5 +90,85 @@ export const livros = [
     genero: "História",
     paginas: 414,
     available: true
+  },
+  {
+    id: 11,
+    titulo: "A Revolução dos Bichos",
+    autor: "George Orwell",
+    genero: "Clássicos",
+    paginas: 152,
+    available: true
+  },
+  {
+    id: 12,
+    titulo: "O Morro dos Ventos Uivantes",
+    autor: "Emily Brontë",
+    genero: "Romance",
+    paginas: 368,
+    available: true
+  },
+  {
+    id: 13,
+    titulo: "Battle Royale",
+    autor: "Koushun Takami",
+    genero: "Distopia",
+    paginas: 664,
+    available: true
+  },
+  {
+    id: 14,
+    titulo: "O Livro dos Cinco Anéis",
+    autor: "Miyamoto Musashi",
+    genero: "Filosofia",
+    paginas: 128,
+    available: true
+  },
+  {
+    id: 15,
+    titulo: "Noites Brancas",
+    autor: "Fiódor Dostoiévski",
+    genero: "Clássicos",
+    paginas: 96,
+    available: true
+  },
+  {
+    id: 16,
+    titulo: "O Príncipe",
+    autor: "Nicolau Maquiavel",
+    genero: "Filosofia",
+    paginas: 176,
+    available: false
+  },
+  {
+    id: 17,
+    titulo: "Carl, o Explorador de Masmorras",
+    autor: "Matt Dinniman",
+    genero: "Fantasia",
+    paginas: 448,
+    available: true
+  },
+  {
+    id: 18,
+    titulo: "Pachinko",
+    autor: "Min Jin Lee",
+    genero: "Drama",
+    paginas: 528,
+    available: true
+  },
+  {
+    id: 19,
+    titulo: "O Cortiço",
+    autor: "Aluísio Azevedo",
+    genero: "Clássicos",
+    paginas: 272,
+    available: true
+  },
+  {
+    id: 20,
+    titulo: "O Ateneu",
+    autor: "Raul Pompeia",
+    genero: "Clássicos",
+    paginas: 256,
+    available: false
   }
 ];
